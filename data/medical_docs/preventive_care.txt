@@ -1,0 +1,31 @@
+Title: Preventive Care and Screening Recommendations - USPSTF Guidelines
+
+Cancer Screening
+
+Breast Cancer Screening
+The United States Preventive Services Task Force (USPSTF) recommends biennial screening mammography for women aged 50 to 74 years. For women aged 40 to 49, the decision to start screening should be individualized based on patient risk factors and values. Women with a first-degree relative with breast cancer or other known risk factors may benefit from earlier screening. MRI screening may be recommended as an adjunct to mammography for women with a lifetime risk of 20% or greater.
+
+Colorectal Cancer Screening
+The USPSTF recommends screening for colorectal cancer starting at age 45 and continuing through age 75. Several screening methods are acceptable, including stool-based tests (fecal immunochemical test annually, or multi-target stool DNA test every 1-3 years), direct visualization tests (colonoscopy every 10 years, CT colonography every 5 years, or flexible sigmoidoscopy every 5 years), and combination approaches. The choice of screening method should consider patient preferences, available resources, and test characteristics.
+
+Lung Cancer Screening
+Annual screening for lung cancer with low-dose computed tomography (LDCT) is recommended for adults aged 50 to 80 years who have a 20 pack-year smoking history and currently smoke or have quit within the past 15 years. Screening should be discontinued once a person has not smoked for 15 years or develops a health problem that substantially limits life expectancy.
+
+Cervical Cancer Screening
+Women aged 21 to 29 should be screened with cervical cytology (Pap test) every 3 years. Women aged 30 to 65 should be screened with cervical cytology every 3 years, HPV testing alone every 5 years, or co-testing (cytology plus HPV testing) every 5 years. Screening is not recommended for women under 21, women over 65 with adequate prior screening, or women who have had a hysterectomy with removal of the cervix.
+
+Cardiovascular Risk Assessment
+
+Lipid Screening
+The USPSTF recommends screening for lipid disorders in men aged 35 and older and women aged 45 and older. Screening at a younger age is recommended for individuals with cardiovascular risk factors such as diabetes, hypertension, smoking, or family history of premature cardiovascular disease.
+
+Diabetes Screening
+Screening for prediabetes and type 2 diabetes is recommended for adults aged 35 to 70 who are overweight or obese. Earlier screening should be considered for individuals with additional risk factors including family history of diabetes, history of gestational diabetes, or membership in high-risk racial/ethnic groups.
+
+Immunizations
+
+All adults should receive an annual influenza vaccine. Adults aged 50 and older should receive the recombinant zoster vaccine (two doses) for shingles prevention. Pneumococcal vaccination is recommended for all adults aged 65 and older, and for younger adults with certain chronic medical conditions. COVID-19 vaccination is recommended for all eligible adults, with boosters as recommended by current guidelines. Tdap (tetanus, diphtheria, pertussis) booster should be administered every 10 years.
+
+Mental Health Screening
+
+The USPSTF recommends screening for depression in the general adult population, including pregnant and postpartum women. The Patient Health Questionnaire-9 (PHQ-9) is a commonly used validated screening tool. Screening for anxiety is recommended for adults under 65 who have not been previously diagnosed. Screening for unhealthy alcohol use is recommended for all adults aged 18 and older, with brief counseling interventions for those engaged in risky drinking.

@@ -1,0 +1,22 @@
+Title: ADA Standards of Medical Care - Type 2 Diabetes Management 2024
+
+Type 2 Diabetes Overview
+Type 2 diabetes mellitus is a chronic metabolic disorder characterized by insulin resistance and relative insulin deficiency. It accounts for approximately 90-95% of all diabetes cases and affects over 37 million Americans.
+
+A1C Targets and Monitoring
+The American Diabetes Association (ADA) recommends an A1C target of less than 7% (53 mmol/mol) for most non-pregnant adults with diabetes. This target has been shown to reduce microvascular complications. However, individualized targets may be appropriate based on several factors:
+- Less stringent targets (such as less than 8%) may be appropriate for patients with a history of severe hypoglycemia, limited life expectancy, advanced complications, or extensive comorbidities.
+- More stringent targets (such as less than 6.5%) may be appropriate for selected patients if achievable without significant hypoglycemia, particularly those with short disease duration, long life expectancy, or no significant cardiovascular disease.
+A1C should be measured at least twice per year in patients meeting treatment goals and quarterly in patients whose therapy has changed or who are not meeting targets.
+
+Blood Glucose Monitoring
+Self-monitoring of blood glucose (SMBG) is recommended for patients on insulin therapy. Continuous glucose monitoring (CGM) systems provide real-time glucose data and can help reduce A1C and hypoglycemia events. The typical fasting blood glucose target is 80-130 mg/dL, and the post-meal target is less than 180 mg/dL.
+
+Pharmacological Treatment
+Metformin remains the preferred initial pharmacological agent for type 2 diabetes when not contraindicated. For patients with established atherosclerotic cardiovascular disease, heart failure, or chronic kidney disease, a GLP-1 receptor agonist or SGLT2 inhibitor with demonstrated cardiovascular benefit should be considered independently of A1C. When additional glucose lowering is needed beyond metformin, the choice of medication should be guided by patient-specific factors including comorbidities, hypoglycemia risk, cost, and patient preferences.
+
+Lifestyle Management
+Medical nutrition therapy and regular physical activity are fundamental components of diabetes management. Adults with diabetes should engage in at least 150 minutes per week of moderate-intensity aerobic activity. Resistance training should be performed at least 2-3 sessions per week. Prolonged sitting should be interrupted every 30 minutes with light activity.
+
+Cardiovascular Risk Management
+Blood pressure targets for most patients with diabetes and hypertension should be less than 130/80 mmHg. Statin therapy is recommended for patients aged 40-75 with diabetes regardless of estimated cardiovascular risk. Aspirin therapy (75-162 mg/day) may be considered as a primary prevention strategy in those with diabetes who are at increased cardiovascular risk.

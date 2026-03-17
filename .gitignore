@@ -1,0 +1,36 @@
+# ── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ───────────────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── Environment Variables (NEVER commit secrets!) ─────────────────
+.env
+
+# ── Vector Database (regenerated from source documents) ───────────
+chroma_db/
+*.json
+!package.json
+
+# ── IDE ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ── Jupyter Notebooks ────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Model Cache ──────────────────────────────────────────────────
+.cache/
+models/

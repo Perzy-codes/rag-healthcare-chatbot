@@ -1,0 +1,22 @@
+Title: Hypertension Clinical Guidelines - JNC 8 and ACC/AHA Updates
+
+Hypertension Overview
+Hypertension, or high blood pressure, is a leading modifiable risk factor for cardiovascular disease, stroke, and kidney disease. It affects approximately 47% of adults in the United States. Blood pressure is measured in millimeters of mercury (mmHg) and expressed as systolic over diastolic pressure.
+
+Blood Pressure Classification
+Normal blood pressure is defined as systolic less than 120 mmHg and diastolic less than 80 mmHg. Elevated blood pressure is systolic 120-129 mmHg and diastolic less than 80 mmHg. Stage 1 hypertension is systolic 130-139 mmHg or diastolic 80-89 mmHg. Stage 2 hypertension is systolic 140 mmHg or higher or diastolic 90 mmHg or higher. Hypertensive crisis is systolic higher than 180 mmHg and/or diastolic higher than 120 mmHg.
+
+Diagnosis
+Hypertension should be diagnosed based on an average of two or more readings obtained on two or more occasions. Out-of-office blood pressure measurements, including ambulatory blood pressure monitoring (ABPM) and home blood pressure monitoring (HBPM), are recommended to confirm the diagnosis and rule out white coat hypertension. Proper measurement technique includes the patient seated quietly for at least 5 minutes, feet flat on the floor, back supported, and arm supported at heart level.
+
+Non-Pharmacological Treatment
+Lifestyle modifications are recommended as the first-line treatment for elevated blood pressure and as an adjunct to pharmacological therapy. The DASH (Dietary Approaches to Stop Hypertension) diet emphasizes fruits, vegetables, whole grains, and low-fat dairy while limiting sodium intake to less than 2300 mg per day (ideally less than 1500 mg for most adults). Regular aerobic exercise of 90-150 minutes per week is recommended. Weight loss of even 5-10% of body weight can significantly reduce blood pressure. Limiting alcohol intake to no more than 2 drinks per day for men and 1 drink per day for women is also recommended.
+
+Pharmacological Treatment
+For most patients with stage 1 hypertension and clinical cardiovascular disease or a 10-year cardiovascular risk of 10% or greater, pharmacological treatment is recommended in addition to lifestyle modifications. First-line antihypertensive agents include thiazide diuretics, ACE inhibitors, ARBs, and calcium channel blockers. For Black patients without heart failure or chronic kidney disease, initial treatment with a thiazide diuretic or calcium channel blocker is recommended. Combination therapy with two first-line agents from different classes is recommended for patients with stage 2 hypertension or blood pressure more than 20/10 mmHg above target.
+
+Special Populations
+For patients with chronic kidney disease and hypertension, treatment with an ACE inhibitor or ARB is recommended, especially if albuminuria is present. For patients with diabetes and hypertension, the blood pressure target is less than 130/80 mmHg, and ACE inhibitors or ARBs are preferred if albuminuria is present. For older adults aged 65 and above, a systolic blood pressure target of less than 130 mmHg is recommended if tolerated.
+
+Monitoring and Follow-up
+Patients initiated on antihypertensive therapy should have follow-up within one month. Once blood pressure is at goal, follow-up visits can be scheduled every 3-6 months. Home blood pressure monitoring is encouraged for all patients with hypertension to improve medication adherence and detect uncontrolled hypertension between office visits.
